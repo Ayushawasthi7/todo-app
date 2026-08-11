@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #35277d,
+        #4d2180
+    );
+}
+
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Main Card */
+
+.todo-app {
+    width: 500px;
+    min-height: 39px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 50px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Heading */
+
+.todo-app h2 {
+    color: #10286b;
+
+    font-size: 36px;
+
+    margin-bottom: 30px;
+}
+
+
+/* Input Row */
+
+.row {
+    width: 100%;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+
+    background: #f0f1f2;
+
+    border-radius: 35px;
+
+    padding-left: 25px;
+
+    margin-bottom: 30px;
+}
+
+
+.row input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 18px;
+
+    color: #555;
+}
+
+
+.row input::placeholder {
+    color: #999;
+}
+
+
+/* Add Button */
+
+.row button {
+    width: 110px;
+    height: 60px;
+
+    border: none;
+    outline: none;
+
+    background: #ff6342;
+
+    color: white;
+
+    font-size: 18px;
+
+    border-radius: 35px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.row button:hover {
+    background: #ff4d2b;
+}
+
+
+/* Task List */
+
+ul {
+    list-style: none;
+}
+
+
+ul li {
+    width: 100%;
+
+    min-height: 45px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    position: relative;
+
+    padding: 8px 40px 8px 5px;
+
+    font-size: 17px;
+
+    color: #333;
+
+    border-bottom: 1px solid #f2f2f2;
+}
+
+
+/* Checkbox Image */
+
+.task-icon {
+    width: 22px;
+    height: 22px;
+
+    object-fit: cover;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+
+/* Completed Task */
+
+ul li.completed span.task-text {
+    text-decoration: line-through;
+
+    color: #999;
+}
+
+
+/* Delete Button */
+
+.delete {
+    position: absolute;
+
+    right: 5px;
+
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    color: #777;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.delete:hover {
+    background: #ff6342;
+
+    color: white;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .todo-app {
+        width: 90%;
+
+        padding: 30px;
+    }
+
+
+    .todo-app h2 {
+        font-size: 28px;
+    }
+
+
+    .row {
+        height: 55px;
+    }
+
+
+    .row button {
+        width: 90px;
+
+        height: 55px;
+
+        font-size: 16px;
+    }
+
+}
